@@ -1,0 +1,25 @@
+# Gradle files
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration files
+local.properties
+*.iml
+
+# Log/OS files
+*.log
+*.swp
+*.swo
+
+# IntelliJ/Android Studio files
+.idea/
+*.iws
+*.ipr
+
+# Keystore files (if any)
+*.jks
+
+# Misc
+.DS_Store
+.env
